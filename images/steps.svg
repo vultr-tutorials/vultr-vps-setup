@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<rect width="880" height="250" fill="#ffffff"/>
+<text x="440" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2d3d">从注册到服务器能用：6 步</text>
+<rect x="20" y="62" width="128" height="120" rx="10" fill="#f4f7fb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="84.0" y="100" text-anchor="middle" font-size="17" font-weight="700" fill="#2b6cb0">1 注册</text>
+<text x="84.0" y="132" text-anchor="middle" font-size="14" fill="#1f2d3d">邮箱 + 密码</text>
+<text x="84.0" y="154" text-anchor="middle" font-size="14" fill="#1f2d3d">点验证邮件</text>
+<path d="M150 122 l12 0" stroke="#8a94a3" stroke-width="2"/><path d="M162 122 l-6 -5 l0 10 z" fill="#8a94a3"/>
+<rect x="164" y="62" width="128" height="120" rx="10" fill="#f4f7fb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="228.0" y="100" text-anchor="middle" font-size="17" font-weight="700" fill="#2b6cb0">2 付款方式</text>
+<text x="228.0" y="132" text-anchor="middle" font-size="14" fill="#1f2d3d">绑卡、支付宝</text>
+<text x="228.0" y="154" text-anchor="middle" font-size="14" fill="#1f2d3d">或 PayPal</text>
+<path d="M294 122 l12 0" stroke="#8a94a3" stroke-width="2"/><path d="M306 122 l-6 -5 l0 10 z" fill="#8a94a3"/>
+<rect x="308" y="62" width="128" height="120" rx="10" fill="#f4f7fb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="372.0" y="100" text-anchor="middle" font-size="17" font-weight="700" fill="#2b6cb0">3 开服务器</text>
+<text x="372.0" y="132" text-anchor="middle" font-size="14" fill="#1f2d3d">选类型、机房</text>
+<text x="372.0" y="154" text-anchor="middle" font-size="14" fill="#1f2d3d">配置、系统</text>
+<path d="M438 122 l12 0" stroke="#8a94a3" stroke-width="2"/><path d="M450 122 l-6 -5 l0 10 z" fill="#8a94a3"/>
+<rect x="452" y="62" width="128" height="120" rx="10" fill="#f4f7fb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="516.0" y="100" text-anchor="middle" font-size="17" font-weight="700" fill="#2b6cb0">4 连上去</text>
+<text x="516.0" y="132" text-anchor="middle" font-size="14" fill="#1f2d3d">用 SSH</text>
+<text x="516.0" y="154" text-anchor="middle" font-size="14" fill="#1f2d3d">登录 root</text>
+<path d="M582 122 l12 0" stroke="#8a94a3" stroke-width="2"/><path d="M594 122 l-6 -5 l0 10 z" fill="#8a94a3"/>
+<rect x="596" y="62" width="128" height="120" rx="10" fill="#f4f7fb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="660.0" y="100" text-anchor="middle" font-size="17" font-weight="700" fill="#2b6cb0">5 初始化</text>
+<text x="660.0" y="132" text-anchor="middle" font-size="14" fill="#1f2d3d">跑一遍</text>
+<text x="660.0" y="154" text-anchor="middle" font-size="14" fill="#1f2d3d">vps-init.sh</text>
+<path d="M726 122 l12 0" stroke="#8a94a3" stroke-width="2"/><path d="M738 122 l-6 -5 l0 10 z" fill="#8a94a3"/>
+<rect x="740" y="62" width="128" height="120" rx="10" fill="#f4f7fb" stroke="#c2410c" stroke-width="2"/>
+<text x="804.0" y="100" text-anchor="middle" font-size="17" font-weight="700" fill="#c2410c">6 不用就删</text>
+<text x="804.0" y="132" text-anchor="middle" font-size="14" fill="#1f2d3d">关机照样扣费</text>
+<text x="804.0" y="154" text-anchor="middle" font-size="14" fill="#1f2d3d">删了才停</text>
+<text x="440" y="228" text-anchor="middle" font-size="13" fill="#8a94a3">示意图。每一步的做法见下面对应的小节。</text></svg>
